@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<h1>ADD FOOD FORM</h1>
+
+<!--  @{ //path }  URL Expression For Dynamic Binding  -->
+<form th:action="@{/food/save}" method ="post">
+
+<!--  name attribute dynamically binds into object MODEl and ENTITY Name and Value in NAME Attribute should be same  -->
+Food Name <input type = "text" name = "foodName"> <br>
+Category <input type = "text" name = "category"> <br>
+Price <input type = "number" name = "price"><br>
+
+<input type= "submit" value = "Add Food"> 
+
+</form>
+
+</body>
+</html>

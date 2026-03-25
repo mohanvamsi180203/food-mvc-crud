@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<h1>Food Dashboard</h1>
+	<table border="1">
+
+		<tr>
+
+			<th>Food Id</th>
+			<th>Food Name</th>
+			<th>Category</th>
+			<th>Price</th>
+			<th>Modify</th>
+			<th>Delete</th>
+		</tr>
+
+		<tr th:each="food:${foodlist}">
+
+			<td>[[${food.foodId}]]</td>
+			<td>[[${food.foodName}]]</td>
+			<td>[[${food.category}]]</td>
+			<td>[[${food.price}]]</td>
+			<td> <a th:href = "@{/food/edit-form/{id}(id=${food.foodId})}">Edit</a>  </td>
+			
+			<td> <a th:href="@{/food/delete-food/{id}(id=${food.foodId})}">Delete</a> </td>
+
+		</tr>
+
+
+	</table>
+
+
+</body>
+</html>

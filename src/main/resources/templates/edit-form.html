@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<form th:action="@{/food/save}" th:object="${editfood}" method="post">
+
+
+		<input type="hidden" th:field="*{foodId}"> Food Name <input
+			type="text" th:field="*{foodName}"> <br> Category <input
+			type="text" th:field="*{Category}"> <br> Price <input
+			type="number" th:field="*{price}"><br> <input
+			type="submit" value="Update Food">
+
+	</form>
+
+</body>
+</html>
